@@ -18,6 +18,11 @@ env/
 
 # Log files
 *.log
+logs/
+
+# Generated ML artifacts
+artifacts/
+*.pkl
 
 # Operating System files
 .DS_Store
